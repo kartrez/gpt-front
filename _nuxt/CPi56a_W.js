@@ -1,1 +1,0 @@
-import{_ as o,g as n,o as s,a9 as t}from"./CIcbrbOX.js";const c={},r={class:"guide-section bg-surface border rounded-xl pa-5 pa-md-6 mb-6 mb-md-8"};function _(e,a){return s(),n("section",r,[t(e.$slots,"default",{},void 0,!0)])}const m=o(c,[["render",_],["__scopeId","data-v-08d8b597"]]);export{m as _};
