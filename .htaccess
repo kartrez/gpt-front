@@ -4,6 +4,11 @@
 Options -MultiViews -Indexes +FollowSymLinks
 DirectoryIndex index.html
 
+# robots.txt и llms.txt с кириллицей: без charset часть читателей видит кракозябры.
+<IfModule mod_mime.c>
+  AddCharset utf-8 .txt
+</IfModule>
+
 RewriteEngine On
 RewriteBase /
 
