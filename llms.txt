@@ -22,7 +22,7 @@
 ## Модели
 
 - [GPT-6 онлайн на русском — Astra, Sol и Luna без VPN](https://gpt-chat.by/gpt-6/): GPT-6 онлайн из Беларуси без VPN: модели GPT-6 Astra, Sol и Luna в чате на русском. Без подписки — оплата с баланса картой БЕЛКАРТ и МИР в BYN.
-- [Клод (Claude) в Беларуси без VPN и зарубежной карты](https://gpt-chat.by/claude/): Как пользоваться Клодом в Беларуси: Anthropic не поддерживает РБ, а здесь Claude Fable, Opus, Sonnet и Haiku работают без VPN и зарубежной карты. Оплата в BYN.
+- [Клод (Claude) в Беларуси без VPN и зарубежной карты](https://gpt-chat.by/claude/): Как пользоваться Клодом в Беларуси и чем заменить подписку Claude Pro: Fable, Opus, Sonnet и Haiku без VPN и зарубежной карты, оплата в BYN за ответы.
 - [Джемини (Gemini) в Беларуси — на русском без VPN](https://gpt-chat.by/gemini/): Джемини, Гемини, Джимини — это Gemini от Google. Работает в Беларуси без VPN: вопросы, перевод и разбор фото на русском, модели Pro и Flash. Оплата в BYN.
 - [Дипсик чат в Беларуси — DeepSeek V4 на русском без VPN](https://gpt-chat.by/deepseek/): Дипсик работает в Беларуси без VPN: DeepSeek V4.1 Flash и V4 Pro рядом с GPT-6, Claude и Gemini — вопросы, переводы и код на русском. Оплата БЕЛКАРТ в BYN.
 - [Грок в Беларуси без VPN: чат, картинки и видео](https://gpt-chat.by/grok/): Грок работает в Беларуси без VPN и X Premium: чат Grok 4.7 на русском, картинки и видео Grok Imagine. Оплата картой БЕЛКАРТ и МИР в BYN, только за запросы.
