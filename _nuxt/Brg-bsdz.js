@@ -1,0 +1,1 @@
+import{_ as a,g as l,o,b as t,aa as r}from"./xnX_LxoB.js";const n={};function c(s,e){return o(),l("div",null,[e[0]||(e[0]=t("header",{class:"flex flex-col items-center bg-purple-900 py-2"},[t("h1",{class:"text-slate-200 text-xs"}," Mobile Layout ")],-1)),r(s.$slots,"default")])}const d=a(n,[["render",c]]);export{d as default};
