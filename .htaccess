@@ -12,6 +12,10 @@ DirectoryIndex index.html
 RewriteEngine On
 RewriteBase /
 
+# Худик. Исходная строка запроса (view, utm_*) сохраняется Apache.
+RewriteRule ^dietolog/?$ https://xn--c1abdlqrb3a.xn--90ais/ [R=301,L]
+RewriteRule ^hudik/?$ https://xn--c1abdlqrb3a.xn--90ais/app/ [R=301,L]
+
 # --- Кэширование (НЕ no-store на всё подряд) ---
 <IfModule mod_headers.c>
     # Хэшированные бандлы — можно кэшировать год
