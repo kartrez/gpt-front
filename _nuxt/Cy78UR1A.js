@@ -1,0 +1,1 @@
+import{r as u}from"./Dhz4vIhy.js";import{d as n}from"./H42D8p_J.js";function a(t,i){const e=n(!1),r=n(null);let f=null;function s(o){o!==void 0&&(f=o),r.value=u(t(),i(),f),e.value=!0}return{isOfferOpen:e,offerPrice:r,openOffer:s}}export{a as u};
