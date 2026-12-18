@@ -12,6 +12,9 @@ DirectoryIndex index.html
 RewriteEngine On
 RewriteBase /
 
+# Список работ переехал в «Тренды». У /galereya/rabota/ остаётся свой адрес.
+RewriteRule ^galereya(/index\.html)?/?$ https://gpt-chat.by/trends/ [R=301,L]
+
 # Худик. Исходная строка запроса (view, utm_*) сохраняется Apache.
 RewriteRule ^dietolog/?$ https://xn--c1abdlqrb3a.xn--90ais/ [R=301,L]
 RewriteRule ^hudik/?$ https://xn--c1abdlqrb3a.xn--90ais/app/ [R=301,L]
