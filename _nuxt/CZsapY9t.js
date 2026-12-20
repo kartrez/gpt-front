@@ -1,1 +1,0 @@
-import{a6 as a,V as r,W as s,M as n,ax as f}from"./BAS5Q-Mc.js";import{t as h,p,s as i}from"./DiaRCWqf.js";function o(){return r(s(n.getItem("auth._token.local")))}function D(){return p(a,o())}async function P(t){const e=await i(t,a,o());f(e,"photo")}function l(t){return h(t,a,o())}export{D as p,P as s,l as t};
