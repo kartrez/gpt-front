@@ -1,0 +1,1 @@
+import{h as o,r as s,k as n,e as f,y as h}from"./BeVL_Nrs.js";import{p as i,t as u,a as p,s as c}from"./tUtcOV47.js";function e(){return s(n(f.getItem("auth._token.local")))}function P(){return p(o,e())}async function m(r,t="photo"){const a=await c(r,o,e());h(a,t)}function w(r,t){const a=e();return t&&i(o,a)?.id!==t?null:u(r,o,a)}export{P as p,m as s,w as t};
