@@ -1,0 +1,1 @@
+import{h as t}from"./D3GgbrMS.js";import{ae as a,a4 as e}from"./DZ0ajDGD.js";import"./Vc2CAOO1.js";const i=a(()=>{if(!t())throw e({statusCode:403,statusMessage:"Доступ запрещён",fatal:!0})});export{i as default};
