@@ -7,6 +7,64 @@ DirectoryIndex index.html
 RewriteEngine On
 RewriteBase /
 
+# Копия от 27.07.2026. Только техническое имя хостинга.
+RewriteCond %{HTTP_HOST} ^vh273\.by3040\.ihb\.by\.?(?::[0-9]+)?$ [NC]
+RewriteRule ^ - [E=OLD_GPT_CHAT_HOST:1]
+
+# Не пересылать данные входа и служебные параметры на другой домен.
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteCond %{QUERY_STRING} (^|&)(code|state|token|access_token|refresh_token|auth|password|session|key)= [NC,OR]
+RewriteCond %{REQUEST_URI} ^/(auth|vscode-auth)(/|$) [NC]
+RewriteRule ^ - [G,L]
+
+# Действующие адреса сайтов и перенесённых разделов.
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^klepa/codanna(?:/index\.html)?/?$ https://klepa.gpt-chat.by/marketplace/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^klepa(?:/overview)?(?:/index\.html)?/?$ https://klepa.gpt-chat.by/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^klepa/([a-z0-9-]+)(?:/index\.html)?/?$ https://klepa.gpt-chat.by/$1/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^guides/vibe-coding(?:-start)?(?:/index\.html)?/?$ https://klepa.gpt-chat.by/vibe-coding/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteCond %{QUERY_STRING} ^(.*&)?scenario=gift(?:&(.*))?$
+RewriteRule ^music(?:/index\.html)?/?$ https://music.gpt-chat.by/v-podarok/?%1%2 [R=301,L,NE]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteCond %{QUERY_STRING} ^(.*&)?scenario=poem(?:&(.*))?$
+RewriteRule ^music(?:/index\.html)?/?$ https://music.gpt-chat.by/iz-stihov/?%1%2 [R=301,L,NE]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteCond %{QUERY_STRING} ^(.*&)?scenario=video(?:&(.*))?$
+RewriteRule ^music(?:/index\.html)?/?$ https://music.gpt-chat.by/dlya-video/?%1%2 [R=301,L,NE]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^music(?:/index\.html)?/?$ https://music.gpt-chat.by/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^music/pesnya-v-podarok(?:/index\.html)?/?$ https://music.gpt-chat.by/v-podarok/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^music/(dlya-video|iz-stihov)(?:/index\.html)?/?$ https://music.gpt-chat.by/$1/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^guides/music-generator(?:/index\.html)?/?$ https://music.gpt-chat.by/kak-sozdat-pesnyu/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^studio(?:/index\.html)?/?$ https://video-studio.gpt-chat.by/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^studio/(?:projects|library)(?:/index\.html)?/?$ https://video-studio.gpt-chat.by/studio/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^studio/share(?:/index\.html)?/?$ https://video-studio.gpt-chat.by/studio/share/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^logo(?:/index\.html)?/?$ https://logo.gpt-chat.by/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^dietolog(?:/index\.html)?/?$ https://xn--c1abdlqrb3a.xn--90ais/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^hudik(?:/index\.html)?/?$ https://xn--c1abdlqrb3a.xn--90ais/app/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^galereya(?:/index\.html)?/?$ https://gpt-chat.by/trends/ [R=301,L]
+
+# Публичные страницы и прямые ссылки на index.html. Прочие запросы обрабатываются как прежде.
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteRule ^(?:index\.html)?$ https://gpt-chat.by/ [R=301,L]
+RewriteCond %{ENV:OLD_GPT_CHAT_HOST} =1
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_-]+)*)(?:/index\.html)?/?$ https://gpt-chat.by/$1/ [R=301,L]
+
 # --- Кэширование (НЕ no-store на всё подряд) ---
 <IfModule mod_headers.c>
     # Хэшированные бандлы — можно кэшировать год
