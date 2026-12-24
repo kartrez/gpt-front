@@ -222,7 +222,7 @@ _nuxt/app-auth.BKdHSDqe.css
 _nuxt/assistants.M-9dX_AU.css
 _nuxt/billing.CS9wbr3Q.css
 _nuxt/builds/latest.json
-_nuxt/builds/meta/93b3c45e-0856-4eaf-b3b1-82eda3d2c732.json
+_nuxt/builds/meta/cea04b3d-dd84-4335-805f-73c2df35af9e.json
 _nuxt/chat-fullscreen.DEHrHUyG.css
 _nuxt/chat-s-dokumentom.C7Op42M8.css
 _nuxt/chat.B1vhHPHM.css
