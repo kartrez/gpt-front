@@ -1,0 +1,1 @@
+import{_ as o}from"./ZgUCOmqr.js";import{H as r,U as l,_ as t,ap as a}from"./WLhAKQ9O.js";const n={};function c(s,e){return l(),r("div",null,[e[0]||(e[0]=t("header",{class:"flex flex-col items-center bg-purple-900 py-2"},[t("h1",{class:"text-slate-200 text-xs"}," Mobile Layout ")],-1)),a(s.$slots,"default")])}const d=o(n,[["render",c]]);export{d as default};
