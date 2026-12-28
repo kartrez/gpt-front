@@ -1,0 +1,1 @@
+import{_ as o}from"./CBD1O6zu.js";import{H as t,U as n,ap as r}from"./ChNggJLh.js";const s={},c={class:"guide-section bg-surface border rounded-xl pa-5 pa-md-6 mb-6 mb-md-8"};function _(e,a){return n(),t("section",c,[r(e.$slots,"default",{},void 0,!0)])}const p=o(s,[["render",_],["__scopeId","data-v-08d8b597"]]);export{p as _};

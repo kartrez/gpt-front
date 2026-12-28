@@ -1,0 +1,1 @@
+import{y as a,p as r,q as s,e as n,V as f}from"./DMdBm5KJ.js";import{t as p,p as h,s as i}from"./DiaRCWqf.js";function o(){return r(s(n.getItem("auth._token.local")))}function D(){return h(a,o())}async function P(t){const e=await i(t,a,o());f(e,"photo")}function l(t){return p(t,a,o())}export{D as p,P as s,l as t};

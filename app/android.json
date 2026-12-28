@@ -1,0 +1,9 @@
+{
+  "versionCode": 16,
+  "versionName": "0.4.12",
+  "url": "https://gpt-chat.by/app/gpt-chat.apk",
+  "notes": [
+    "Список чатов обновляется при возвращении из разговора. Пока чат открыт, приложение больше не перечитывает список после каждого ответа."
+  ],
+  "minSupportedVersionCode": 1
+}

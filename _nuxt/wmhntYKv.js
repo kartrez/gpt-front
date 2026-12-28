@@ -1,0 +1,1 @@
+function e(a){return a==null?"":String(a).trim()}function m(a){const i=e(a?.username),r=e(a?.telegramExternalId),t=e(a?.googleDisplayName)||e(a?.yandexDisplayName),n=e(a?.email);return r?{primary:i||"—",secondary:r}:{primary:t||n||"—",secondary:t&&n?n:""}}export{m as a};

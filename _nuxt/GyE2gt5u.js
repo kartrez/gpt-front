@@ -1,0 +1,1 @@
+import{_ as o}from"./DMHcatc-.js";import{G as t,U as n,ap as r}from"./H42D8p_J.js";const s={},c={class:"guide-section bg-surface border rounded-xl pa-5 pa-md-6 mb-6 mb-md-8"};function a(e,_){return n(),t("section",c,[r(e.$slots,"default",{},void 0,!0)])}const f=o(s,[["render",a],["__scopeId","data-v-a86ef7e6"]]);export{f as _};
