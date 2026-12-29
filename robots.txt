@@ -9,5 +9,5 @@ User-agent: Yandex
 Allow: /
 Disallow: /api/
 Disallow: /admin/
-Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&utm_referer&utm_ya_campaign&yabizcmpgn&utm_candidate&ybaip&etext&cb&media_id&media_author_id&ranking_info_token&spm&recharge&v&_
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&utm_referer&utm_ya_campaign&yabizcmpgn&utm_candidate&ybaip&etext&cb&media_id&media_author_id&ranking_info_token&spm&recharge&v&_&ttclid&googsrc&hl&trk&brid&shem&logging_media_id&logging_media_author_id&_ym_debug
 Clean-param: code&state /auth/
