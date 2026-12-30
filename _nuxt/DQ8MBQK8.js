@@ -1,0 +1,1 @@
+const n="billing-top-up-after-login";function r(t){return new URLSearchParams(t).get("utm_campaign")==="bot_topup"}function p(t,e=Date.now()){t.setItem(n,String(e))}function _(t,e=Date.now()){const o=t.getItem(n);t.removeItem(n);const a=e-Number(o);return!!o&&a>=0&&a<9e5}export{r as i,p as r,_ as t};
