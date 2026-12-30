@@ -7,7 +7,7 @@
 - Вход через Telegram или Google. Есть бесплатная модель с дневным лимитом, остальные модели — с общего баланса в BYN за использование; актуальные тарифы — на странице https://gpt-chat.by/pricing/.
 - Баланс пополняется картами БЕЛКАРТ, Visa и Mastercard белорусских банков и картами МИР, счёт ведётся в BYN.
 - Официальные ChatGPT, Claude и Gemini Беларусь не поддерживают — их нет в списках стран OpenAI, Anthropic и Google; обзор с источниками — https://gpt-chat.by/neyroseti-v-belarusi/.
-- Есть приложение для Android и бот в Telegram; аккаунт и баланс общие с сервисами на поддоменах gpt-chat.by.
+- GPT Chat можно скачать для Android и Windows 10 и 11 (x64). Есть бот в Telegram. Аккаунт и баланс общие с сервисами на поддоменах gpt-chat.by.
 
 ## Главное
 
@@ -16,7 +16,7 @@
 - [Какие нейросети работают в Беларуси — декабрь 2026](https://gpt-chat.by/neyroseti-v-belarusi/): ChatGPT, Claude и Gemini официально не работают в Беларуси: списки стран и как пользоваться ими без VPN с оплатой в BYN. Ещё в чате — DeepSeek, Qwen, Grok.
 - [Какие нейросети выбирают в Беларуси — ноябрь 2026](https://gpt-chat.by/populyarnye-neyroseti-v-belarusi/): Статистика GPT Chat: доли Claude, Gemini, GPT, DeepSeek и других нейросетей в Беларуси, США против Китая, изменения по месяцам. Обновляется каждый месяц.
 - [ИИ-инструменты онлайн без VPN — озвучка, презентации, фото](https://gpt-chat.by/instrumenty/): Каталог ИИ-инструментов GPT Chat: презентации из темы, озвучка текста, транскрибация, гуманизация, чат с документом, фото, видео и музыка. Один баланс в BYN, без подписки.
-- [Скачать чат GPT на Android бесплатно, без VPN](https://gpt-chat.by/skachat-chat-gpt/): Скачайте приложение GPT Chat для Android в Беларуси: чат с GPT, Claude и Gemini без VPN. Бесплатная модель с дневным лимитом, пополнение баланса картой в BYN.
+- [Скачать чат GPT на Android и Windows бесплатно](https://gpt-chat.by/skachat-chat-gpt/): Скачайте GPT Chat на Android или Windows 10 и 11. Чат с GPT, Claude и Gemini без VPN в Беларуси, один аккаунт и общий баланс в BYN для телефона и компьютера.
 - [ChatGPT в Telegram — GPT Luna и бесплатный чат](https://gpt-chat.by/telegram/): Телеграм-бот GPT Chat: ChatGPT, Claude, Gemini и другие нейросети в Telegram без VPN. Бесплатная модель, картинки, видео, музыка, озвучка. Оплата БЕЛКАРТ и МИР в BYN.
 - [О проекте GPT-Chat — агрегатор нейросетей в Беларуси и России](https://gpt-chat.by/about/): GPT-Chat — легальный агрегатор нейросетей (OpenAI, Claude, Gemini, Qwen) на русском без VPN в Беларуси и России. Легально зарегистрированы в РБ, оплата картами МИР/БЕЛКАРТ/Visa/Mastercard через WebPay. Узнайте о команде, миссии и безопасности данных.
 
