@@ -1,0 +1,1 @@
+import{ah as r,d as a,D as i,a8 as t,ai as o,h as s}from"./Cw7hUtzU.js";import{r as n}from"./DQ8MBQK8.js";import"./Bm62XZEV.js";const m=r(e=>{if(!a().loggedIn){if(window.location.pathname.replace(/\/$/,"")!=="/billing")return i(e.fullPath,{external:!0});throw e.query.subscribe||n(s),t(o)}});export{m as default};
