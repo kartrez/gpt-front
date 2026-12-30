@@ -1,0 +1,1 @@
+import{d as c,v as s,o as l}from"./Bm62XZEV.js";function p(r){const a=c(!1),o=c(!1);let i,e=0;function t(){e++,clearTimeout(i),a.value=!1,o.value=!1}async function u(){t();const n=e;try{if(await navigator.clipboard.writeText(r()),n!==e)return;a.value=!0,i=setTimeout(t,2e3)}catch{n===e&&(o.value=!0)}}return s(r,t),l(t),{copy:u,isCopied:a,copyFailed:o}}export{p as u};
