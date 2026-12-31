@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="204" viewBox="0 0 384 204" fill="none">
+  <defs>
+    <linearGradient id="frame" x2=".28" y2="1">
+      <stop stop-color="#f6fbff"/>
+      <stop offset="1" stop-color="#9bb6d5"/>
+    </linearGradient>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#9eb4d1"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#182745" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#203a5d" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/>
+    <g id="send">
+      <circle r="7" fill="#86c8b6"/>
+      <path d="M0 3V-3M-3 0L0 -3 3 0" stroke="#1b3646" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <ellipse cx="198" cy="183" rx="186" ry="15" fill="url(#shadow)"/>
+  <path d="M46 147C-25 139 13 76 125 41S367 13 370 61C374 96 289 147 208 166" stroke="#c3dffe" stroke-opacity=".3" stroke-dasharray="3 6" stroke-linecap="round"/>
+  <use href="#star" x="30" y="71" fill="#bbeee0"/>
+  <use href="#star" x="346" y="43" fill="#d6e8ff"/>
+  <use href="#star" transform="translate(359 53) scale(.5)" fill="#98d4c7"/>
+  <circle cx="60" cy="21" r="2" fill="#e1efff"/>
+  <circle cx="358" cy="134" r="3" fill="#97ccca"/>
+  <!-- Ноутбук -->
+  <rect x="48" y="19" width="262" height="156" rx="11" fill="url(#frame)"/>
+  <rect x="50" y="21" width="258" height="153" rx="9" fill="#151f32"/>
+  <rect x="56" y="27" width="246" height="141" rx="4" fill="#292e3c"/>
+  <path d="M56 31Q56 27 60 27H298Q302 27 302 31V45H56Z" fill="#477d72"/>
+  <circle cx="66" cy="36" r="5" fill="#eaf4fb"/>
+  <path d="M78 36H104M277 36H283M290 34L294 38M294 34L290 38" stroke="#dfefef" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M56 45H116V168H60Q56 168 56 164Z" fill="#414858"/>
+  <rect x="62" y="53" width="48" height="13" rx="3" fill="#647b96"/>
+  <g stroke="#c2d0e3" stroke-linecap="round" stroke-width="3">
+    <path d="M70 59.5H94" stroke="#ecf1f8"/>
+    <path d="M65 78H95M65 89H102M65 100H87M65 111H95M65 122H101" opacity=".58"/>
+  </g>
+  <rect x="181" y="55" width="97" height="25" rx="9" fill="#6081a8"/>
+  <path d="M193 65H265M193 71H236" stroke="#e0eeff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="135" cy="97" r="8" fill="#91d0bf"/>
+  <use href="#star" transform="translate(135 97) scale(.6)" fill="#203545"/>
+  <rect x="148" y="88" width="110" height="41" rx="9" fill="#424d60"/>
+  <path d="M159 99H214M159 108H245M159 117H228" stroke="#bdcde0" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="129" y="138" width="157" height="21" rx="10.5" fill="#414959" stroke="#616c81"/>
+  <path d="M142 145V152M138.5 148.5H145.5" stroke="#cddbef" stroke-linecap="round" stroke-width="1.5"/>
+  <use href="#send" x="274" y="148"/>
+  <path d="M27 173H331V176Q330 184 317 184H41Q28 184 27 176Z" fill="url(#base)"/>
+  <path d="M151 173H207Q206 178 201 178H157Q152 178 151 173" fill="#8da7c6"/>
+  <!-- Телефон -->
+  <rect x="262" y="62" width="72" height="128" rx="13" fill="#14223a" opacity=".4"/>
+  <rect x="267" y="59" width="71" height="132" rx="13" fill="#162137" stroke="url(#frame)" stroke-width="2"/>
+  <rect x="271" y="63" width="63" height="124" rx="9" fill="#2c3445"/>
+  <path d="M271 72Q271 63 280 63H325Q334 63 334 72V87H271Z" fill="#477d72"/>
+  <rect x="292" y="65" width="21" height="4" rx="2" fill="#162137"/>
+  <path d="M277 76H284M277 79H284M294 77.5H311" stroke="#d3edea" stroke-linecap="round" stroke-width="1.5"/>
+  <rect x="286" y="95" width="42" height="18" rx="6" fill="#6081a8"/>
+  <path d="M293 102H321M293 107H309" stroke="#e0eeff" stroke-linecap="round" stroke-width="2.3"/>
+  <rect x="277" y="120" width="45" height="28" rx="6" fill="#455267"/>
+  <path d="M284 128H304M284 134H315M284 140H310" stroke="#bdcde0" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="276" y="158" width="53" height="16" rx="8" fill="#414959" stroke="#616c81"/>
+  <use href="#send" transform="translate(320 166) scale(.8)"/>
+  <path d="M294 183H311" stroke="#cedaeb" stroke-width="2" stroke-linecap="round"/>
+</svg>
