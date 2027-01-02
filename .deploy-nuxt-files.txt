@@ -241,7 +241,7 @@ _nuxt/app-auth.BKdHSDqe.css
 _nuxt/assistants.M-9dX_AU.css
 _nuxt/billing.DakJY336.css
 _nuxt/builds/latest.json
-_nuxt/builds/meta/da2a5404-9c15-479f-ad17-afcad3f93070.json
+_nuxt/builds/meta/8fd21835-4a29-455e-a9c7-1e195bdf292a.json
 _nuxt/bxWLKPGp.js
 _nuxt/cTW5I6Je.js
 _nuxt/cUa0WOtA.js
